@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <h1 data-i18n="adminTitle"></h1>
+        <p data-i18n="adminHint"></p>
+      </div>
+      <div class="controls">
+        <button class="pill" id="langBtn"></button>
+        <button class="pill" id="themeBtn" data-i18n="theme"></button>
+        <button class="pill" id="logoutBtn" data-i18n="logout"></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Inbox</h2>
+      <div id="list" class="notice">...</div>
+    </div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
